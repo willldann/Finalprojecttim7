@@ -1,0 +1,56 @@
+========================================
+  CARA MENJALANKAN PROJECT ATM C++
+========================================
+
+1. Buka Command Prompt (Windows) atau Terminal (Linux/Mac).
+
+2. Masuk ke folder project ini:
+   cd path/ke/ATM_Sederhana_Final
+
+3. Kompilasi program:
+   g++ -o atm main.cpp
+
+   (Semua file .cpp lain otomatis digabung karena di-include di main.cpp)
+
+4. Jalankan program:
+   - Windows : atm.exe
+   - Linux/Mac : ./atm
+
+5. Data akun yang tersedia untuk uji coba:
+
+   Rekening : 1001
+   PIN      : 1111
+   Nama     : Andi
+   Saldo    : Rp 500.000
+
+   Rekening : 1002
+   PIN      : 2222
+   Nama     : Budi
+   Saldo    : Rp 750.000
+
+   Rekening : 1003
+   PIN      : 3333
+   Nama     : Citra
+   Saldo    : Rp 300.000
+
+========================================
+  STRUKTUR FILE
+========================================
+
+main.cpp       → Pusat program + data global (array)
+login.cpp      → Login & validasi PIN
+menu.cpp       → Menu utama & menu nasabah
+transaksi.cpp  → Cek saldo, setor, tarik
+transfer.cpp   → Transfer antar rekening
+riwayat.cpp    → Simpan & tampil riwayat transaksi
+
+PENJELASAN_KODE_ATM.pdf → Penjelasan lengkap per file & per bagian kode
+
+========================================
+  CATATAN PENTING
+========================================
+
+- Program ini hanya menggunakan materi dasar:
+  Percabangan, Perulangan, Fungsi, dan Array.
+- Tidak menggunakan Class, Struct, Pointer, Vector, atau File.
+- Cocok untuk presentasi mahasiswa semester awal.
